@@ -12,4 +12,7 @@ export class RegisterDto {
 
   @IsBoolean()
   isActive: boolean = true;
+
+  @IsBoolean()
+  isAdmin: boolean = false;
 }
